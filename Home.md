@@ -1,4 +1,4 @@
-# Tags in Jahia applications employing java
+# **Tags in Jahia applications employing java**
 
 ## In the java folder and then on the com and halloCollar folders; locate the program halloCollarTag.java, whose content is:
 
